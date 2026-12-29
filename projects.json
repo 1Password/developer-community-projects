@@ -415,5 +415,15 @@
 		"description": "Lightweight connector that uses 1Password Server items to drive SSH, SCP, RSYNC and SFTP sessions.\n\nThis tool fetches connection data (host, user, SSH key or password) from 1Password via the 1Password CLI and runs the requested remote command using the appropriate authentication method.",
 		"createdAt": "2025-08-20",
 		"tags": ["1p-connector", "augcampos", "1password", "bash", "script", "ssh", "scp", "rsync", "sftp", "ssh auth", "key", "fix", "SSH server six-key limit", "Too many authentication failures"]
+	},
+	{
+		"category": "repo",
+		"id": "onepassword-sort",
+		"title": "onepassword-sort",
+		"author": "Bert Verhelst (bertyhell)",
+		"url": "https://github.com/bertyhell/onepassword-sort",
+		"description": "Sort the fields inside a 1Password item alphabetically, using the 1Password CLI. Supports items with sections and has a dry run to preview the new order.",
+		"createdAt": "2026-12-02",
+		"tags": ["cli", "npm", "typescript", "cleanup", "windows", "macos", "linux"]
 	}
 ]
