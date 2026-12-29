@@ -415,5 +415,15 @@
 		"description": "Lightweight connector that uses 1Password Server items to drive SSH, SCP, RSYNC and SFTP sessions.\n\nThis tool fetches connection data (host, user, SSH key or password) from 1Password via the 1Password CLI and runs the requested remote command using the appropriate authentication method.",
 		"createdAt": "2025-08-20",
 		"tags": ["1p-connector", "augcampos", "1password", "bash", "script", "ssh", "scp", "rsync", "sftp", "ssh auth", "key", "fix", "SSH server six-key limit", "Too many authentication failures"]
+	},
+	{
+		"category": "repo",
+		"id": "onepassword-dotenv",
+		"title": "onepassword-dotenv",
+		"author": "Bert Verhelst (bertyhell)",
+		"url": "https://github.com/bertyhell/onepassword-dotenv",
+		"description": "Run a command with the fields of a 1Password item injected as environment variables, using the 1Password CLI. Keeps the env vars of a project in a single 1Password item, with optional local overrides.",
+		"createdAt": "2026-12-03",
+		"tags": ["cli", "env", "npm", "typescript", "secret reference"]
 	}
 ]
